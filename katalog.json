@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1793529081,
+  "terbit": 1793529085,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -1662,6 +1662,41 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-senja-gugur-v1-senja.jpg",
           "sha256": "7a7d867d9dacb9caf8d82100325ee0655c37c26ea6b0efdd5b4b707481df5574",
           "size": 235125
+        }
+      ]
+    },
+    {
+      "id": "preset-bara-kenangan",
+      "kategori": "preset",
+      "nama": "BaraKenangan",
+      "premium": true,
+      "versi": 1,
+      "grup": "umum",
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-bara-kenangan-v1-thumb.png",
+        "sha256": "e801cec452647a9263c6cb0a2c6522b9ebc3d3a717724f3d3c7e99db3b9a44c1",
+        "size": 216383
+      },
+      "file": [
+        {
+          "nama": "bara.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-bara-kenangan-v1-bara.png",
+          "sha256": "c71134d771e28a3e2885ba0f080833b0fd582dd48ec100171e32dc8de2d9c1bf",
+          "size": 4898
+        },
+        {
+          "nama": "hati.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-bara-kenangan-v1-hati.png",
+          "sha256": "4a30f5c0cd8dc14f985769ed0db131be63efaadce2e20a3de5f3df253afe7b30",
+          "size": 8854
+        },
+        {
+          "nama": "preset.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-bara-kenangan-v1-preset.json",
+          "sha256": "e646f7974cd5294ddf1f643cb72778096f442cc60eb9ae26d222e98cae4c75ef",
+          "size": 7346
         }
       ]
     }
