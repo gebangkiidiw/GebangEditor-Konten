@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1793391261,
+  "terbit": 1793529081,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -1621,6 +1621,47 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-shalawat-emas-v1-preset.json",
           "sha256": "b67bdf8a24984cce3ae2ad403425406547478c5310a924494aed0ecd27bafcea",
           "size": 1072
+        }
+      ]
+    },
+    {
+      "id": "preset-senja-gugur",
+      "kategori": "preset",
+      "nama": "SenjaGugur",
+      "premium": true,
+      "versi": 1,
+      "grup": "umum",
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-senja-gugur-v1-thumb.png",
+        "sha256": "a83bf3355b4ddb4e16d2ae5265dea3135cc01e3ad4c17dc7ecc11060de8b693d",
+        "size": 126059
+      },
+      "file": [
+        {
+          "nama": "preset.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-senja-gugur-v1-preset.json",
+          "sha256": "64f390a38f978bdbbce09f07322b03ab20d2f67242ea3a5fe4272fef9b03b5dd",
+          "size": 4165
+        },
+        {
+          "nama": "sakura.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-senja-gugur-v1-sakura.png",
+          "sha256": "a21fc15556c31161a1658e45cd8384b2781b6aa8a95734a73ad7135fca6eb59c",
+          "size": 49778
+        },
+        {
+          "nama": "senja-potret.jpg",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-senja-gugur-v1-senja-potret.jpg",
+          "sha256": "efcb22bcb60260baef2ad8022fa962fe03f7e4914b2b01b4ba0b0dc8c29b40dd",
+          "size": 237979
+        },
+        {
+          "nama": "senja.jpg",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-senja-gugur-v1-senja.jpg",
+          "sha256": "7a7d867d9dacb9caf8d82100325ee0655c37c26ea6b0efdd5b4b707481df5574",
+          "size": 235125
         }
       ]
     }
