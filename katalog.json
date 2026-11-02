@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1793529085,
+  "terbit": 1793643083,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -1697,6 +1697,35 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-bara-kenangan-v1-preset.json",
           "sha256": "e646f7974cd5294ddf1f643cb72778096f442cc60eb9ae26d222e98cae4c75ef",
           "size": 7346
+        }
+      ]
+    },
+    {
+      "id": "preset-panel-ayat",
+      "kategori": "preset",
+      "nama": "Panel Ayat",
+      "premium": true,
+      "versi": 1,
+      "grup": "murotal",
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-panel-ayat-v1-thumb.png",
+        "sha256": "bd03d1588f8c33132664de13af073934357b255d1b3c690b664584c46e2fcdd7",
+        "size": 97647
+      },
+      "file": [
+        {
+          "nama": "panel.webp",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-panel-ayat-v1-panel.webp",
+          "sha256": "985f352f61e9b845de94fd6065f65648276a86c2da9cc7df4cde0832a168d7f6",
+          "size": 89516
+        },
+        {
+          "nama": "preset.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-panel-ayat-v1-preset.json",
+          "sha256": "a730f88258f8f24a5ac2028148921f927e58dbc1c601cde00e99f07ca5197a8d",
+          "size": 4860
         }
       ]
     }
