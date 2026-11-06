@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1793643083,
+  "terbit": 1793939844,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -1726,6 +1726,35 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-panel-ayat-v1-preset.json",
           "sha256": "a730f88258f8f24a5ac2028148921f927e58dbc1c601cde00e99f07ca5197a8d",
           "size": 4860
+        }
+      ]
+    },
+    {
+      "id": "preset-panel-ayat-hijau",
+      "kategori": "preset",
+      "nama": "Panel Ayat Hijau",
+      "premium": true,
+      "versi": 1,
+      "grup": "murotal",
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-panel-ayat-hijau-v1-thumb.png",
+        "sha256": "a66c4b0aaef504407d8b9b21be3d5033e783f3b698eb8865ec8197b9facfdb5e",
+        "size": 104589
+      },
+      "file": [
+        {
+          "nama": "panel.webp",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-panel-ayat-hijau-v1-panel.webp",
+          "sha256": "5d86bc6450e00b588f0de8d27349fa828c4893e448db27c30825c0dc2e288815",
+          "size": 92498
+        },
+        {
+          "nama": "preset.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-panel-ayat-hijau-v1-preset.json",
+          "sha256": "5b8f9ab69766f7d77e070e8b39a3cadd17619afa9aa144fcac2f3f38866397b3",
+          "size": 4871
         }
       ]
     }
