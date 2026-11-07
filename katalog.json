@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1793939844,
+  "terbit": 1794065279,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -1755,6 +1755,35 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-panel-ayat-hijau-v1-preset.json",
           "sha256": "5b8f9ab69766f7d77e070e8b39a3cadd17619afa9aa144fcac2f3f38866397b3",
           "size": 4871
+        }
+      ]
+    },
+    {
+      "id": "preset-ayat-lantang",
+      "kategori": "preset",
+      "nama": "Ayat Lantang",
+      "premium": true,
+      "versi": 1,
+      "grup": "murotal",
+      "minApp": "0.1.19",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-ayat-lantang-v1-thumb.png",
+        "sha256": "f3730bdccc64575e28dcf2179b90063375ff554d170173ed4ccd62340946debe",
+        "size": 143480
+      },
+      "file": [
+        {
+          "nama": "luckiest-guy.woff2",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-ayat-lantang-v1-luckiest-guy.woff2",
+          "sha256": "7a975da2e8085d0c89cf6c21987af4b49c103ee0a09bb1c05c6c25ca897fad49",
+          "size": 21360
+        },
+        {
+          "nama": "preset.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-ayat-lantang-v1-preset.json",
+          "sha256": "bcf446cfacc69b0e3f773d2721812cc24b872147bc95a04e336f722a9cb5ab9c",
+          "size": 1103
         }
       ]
     }
