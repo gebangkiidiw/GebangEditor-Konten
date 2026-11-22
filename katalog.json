@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1795332335,
+  "terbit": 1795332340,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -1853,6 +1853,41 @@
           "nama": "preset.json",
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-anak-gelembung-pink-v1-preset.json",
           "sha256": "b255cf6e2678c481587678feda4154a748633d74c03920ccb09fcfc221febbae",
+          "size": 935
+        }
+      ]
+    },
+    {
+      "id": "preset-anak-gelembung-biru",
+      "kategori": "preset",
+      "nama": "Anak Gelembung Biru",
+      "premium": true,
+      "versi": 1,
+      "grup": "umum",
+      "minApp": "0.1.27",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-anak-gelembung-biru-v1-thumb.png",
+        "sha256": "4e470b5c4f569aa3a74c214011a26c184e1532661999977881b7585a5dc64324",
+        "size": 38410
+      },
+      "file": [
+        {
+          "nama": "OFL-Fredoka.txt",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-anak-gelembung-biru-v1-OFL-Fredoka.txt",
+          "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab",
+          "size": 4388
+        },
+        {
+          "nama": "fredoka-bold.woff2",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-anak-gelembung-biru-v1-fredoka-bold.woff2",
+          "sha256": "c4dd8f13ef1ae7558f0c9b879507b7bc407bf42f73d1a8b29dbed4b8eb2f44ae",
+          "size": 14944
+        },
+        {
+          "nama": "preset.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-anak-gelembung-biru-v1-preset.json",
+          "sha256": "269ef65ec42336f07c6df8ddee0d38059d7ec4f9a77811c18c5c81a0eede628f",
           "size": 935
         }
       ]
