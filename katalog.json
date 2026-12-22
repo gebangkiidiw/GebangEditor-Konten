@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959623,
+  "terbit": 1797959628,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2987,6 +2987,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-chat-mengetik-v1-chat-mengetik.gif",
           "sha256": "bcf8b9c25f9ff76f5c00a4d221f03b21ad03560f9128a792e24feac8e65ac8ab",
           "size": 606791
+        }
+      ]
+    },
+    {
+      "id": "stiker-huruf-pelangi",
+      "kategori": "stiker",
+      "nama": "Huruf Pelangi",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-huruf-pelangi-v1-thumb.png",
+        "sha256": "b38251c299ef44fe236ce56d871916ebf299b78220875df2dc487ecc955b0e0b",
+        "size": 24971
+      },
+      "file": [
+        {
+          "nama": "huruf-pelangi.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-huruf-pelangi-v1-huruf-pelangi.gif",
+          "sha256": "b5a37ea00fe3e33ce9857c663443e92a7a0d29297970df0bc6e8e27eaf94cb92",
+          "size": 294318
         }
       ]
     }
