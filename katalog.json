@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959424,
+  "terbit": 1797959429,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2092,6 +2092,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ginkgo-emas-v1-partikel.json",
           "sha256": "827d715560db0f267b833a121762c500da99d1cedc1933f0b1e6eeaa386edee5",
           "size": 813
+        }
+      ]
+    },
+    {
+      "id": "partikel-hati-piksel",
+      "kategori": "partikel",
+      "nama": "Hati piksel",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-hati-piksel-v1-thumb.png",
+        "sha256": "919b1def245906275bab26fa24c4391ee7bc03517114d0aee770868fc793015e",
+        "size": 30695
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-hati-piksel-v1-gambar.png",
+          "sha256": "1ef6a11030e24db05b0623552b3ea45a6f7b1b892e66eef647957c2dd9094437",
+          "size": 1375
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-hati-piksel-v1-partikel.json",
+          "sha256": "c4d1fbfe1294198e4c6d2d132807f9afd90090fc91e8b90921fd10f10adbc525",
+          "size": 946
         }
       ]
     }
