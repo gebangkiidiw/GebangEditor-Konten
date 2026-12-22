@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959472,
+  "terbit": 1797959478,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2344,6 +2344,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-not-musik-v1-partikel.json",
           "sha256": "90ecab2735e5825037b2c2552e0e9af7bb6baaed1665e764a0cb14ecee7dc1b9",
           "size": 1030
+        }
+      ]
+    },
+    {
+      "id": "partikel-permata",
+      "kategori": "partikel",
+      "nama": "Permata berkilau",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-permata-v1-thumb.png",
+        "sha256": "22569820f94ddb007c55a00670ec4bbe8d1b7ab9bbddd909f6a1f16ea243d994",
+        "size": 39584
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-permata-v1-gambar.png",
+          "sha256": "e7ee8ce9a717a6670a424a88ce230dff55dfd17e558ab0e42c6a5a9a34e43481",
+          "size": 15040
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-permata-v1-partikel.json",
+          "sha256": "c9b408098f2e2934f756e877cb49d27e4873d3ca8bfbf04bbeba6a171fc87c03",
+          "size": 1043
         }
       ]
     }
