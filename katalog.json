@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959511,
+  "terbit": 1797959516,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2528,6 +2528,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-batang-pelangi-v1-batang-pelangi.vstpl",
           "sha256": "c03e4c0381bf80e01c83c3b5dcd54c5520789cc78f93a190282eae44c710e4ad",
           "size": 598
+        }
+      ]
+    },
+    {
+      "id": "dj-busur-senja",
+      "kategori": "dj",
+      "nama": "Busur Senja",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-busur-senja-v1-thumb.png",
+        "sha256": "4f87fc0c0d276fb94f89fcd52dc2edbbf8f23e35350ad2d19dd7213574bf80d2",
+        "size": 27581
+      },
+      "file": [
+        {
+          "nama": "busur-senja.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-busur-senja-v1-busur-senja.vstpl",
+          "sha256": "fae87fb67e492c4e3f2d3b1790b260c489b05606063f8ab1f1f701be2425d9f2",
+          "size": 1100
         }
       ]
     }
