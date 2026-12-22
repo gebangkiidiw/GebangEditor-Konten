@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959600,
+  "terbit": 1797959605,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2902,6 +2902,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-retro-synthwave-v1-retro-synthwave.vstpl",
           "sha256": "c8f336cfea98b18f677b7edab78b9fa1f93dffea0d75ac61cd52aa4bcf2ec177",
           "size": 2202
+        }
+      ]
+    },
+    {
+      "id": "dj-titik-kristal",
+      "kategori": "dj",
+      "nama": "Titik Kristal",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-titik-kristal-v1-thumb.png",
+        "sha256": "75793d9045124d8517ff562a83178282a0b8322f4596f4d5d02fcd3e63f98613",
+        "size": 26608
+      },
+      "file": [
+        {
+          "nama": "titik-kristal.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-titik-kristal-v1-titik-kristal.vstpl",
+          "sha256": "4e96d5b4c6dd38d31f2f4aa159ae43754036aac79061b1adf7dc9e620e0f0bd4",
+          "size": 1188
         }
       ]
     }
