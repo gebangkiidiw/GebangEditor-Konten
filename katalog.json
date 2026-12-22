@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959706,
+  "terbit": 1797959713,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3281,6 +3281,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-saklar-aktif-v1-saklar-aktif.gif",
           "sha256": "ac7cc25c734e6f45d3071382f9c927ffb4f665ee15896a2f32856aa92325e971",
           "size": 239025
+        }
+      ]
+    },
+    {
+      "id": "stiker-stempel-merah",
+      "kategori": "stiker",
+      "nama": "Stempel Merah",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-stempel-merah-v1-thumb.png",
+        "sha256": "1fe56833c4c83d7bbb444a516e99d89a4b93572d9da914b9f103529bbe5e3734",
+        "size": 34185
+      },
+      "file": [
+        {
+          "nama": "stempel-merah.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-stempel-merah-v1-stempel-merah.gif",
+          "sha256": "6b8e8a78b075df2db9df5dfb26716cca459cd20e23e81eca8cc4cdf93771c9c2",
+          "size": 588704
         }
       ]
     }
