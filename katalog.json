@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959556,
+  "terbit": 1797959561,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2726,6 +2726,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-mahkota-emas-v1-mahkota-emas.vstpl",
           "sha256": "8acec8004fb120bb7c5a9e837c52423802eb77c64523e9b9fe1e058aaf9b1099",
           "size": 4948
+        }
+      ]
+    },
+    {
+      "id": "dj-malam-ramadan",
+      "kategori": "dj",
+      "nama": "Malam Ramadan",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-malam-ramadan-v1-thumb.png",
+        "sha256": "a01cff2613bc24b1768f16961f068788659b8f977942aab962b1968f20ed0310",
+        "size": 27197
+      },
+      "file": [
+        {
+          "nama": "malam-ramadan.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-malam-ramadan-v1-malam-ramadan.vstpl",
+          "sha256": "6d6b3ad8a4d40800d94b0b4741b123f511207ca04971400429baf455e0dda744",
+          "size": 37732
         }
       ]
     }
