@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959532,
+  "terbit": 1797959537,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2616,6 +2616,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-detak-cinta-v1-detak-cinta.vstpl",
           "sha256": "e66c46ea2fd8cc641f27b60b630a18eb6b551781c8d16cef3516fac6da2bde72",
           "size": 16838
+        }
+      ]
+    },
+    {
+      "id": "dj-garis-denyut",
+      "kategori": "dj",
+      "nama": "Garis Denyut",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-garis-denyut-v1-thumb.png",
+        "sha256": "8c481fdbb0303d1ea32672be4792fbf46fabe3405feab97478f068aa8a0c9fee",
+        "size": 25692
+      },
+      "file": [
+        {
+          "nama": "garis-denyut.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-garis-denyut-v1-garis-denyut.vstpl",
+          "sha256": "20f0b55d923818f1cf8d29e50cc3d64a8258c4970a2bf9608c78289a207d3787",
+          "size": 954
         }
       ]
     }
