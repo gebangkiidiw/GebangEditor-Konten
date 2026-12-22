@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959397,
+  "terbit": 1797959403,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -1952,6 +1952,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-balon-warna-v1-partikel.json",
           "sha256": "84263c725c1d24df5d6d6e471b06a96e5d1db51a4f613d2d8e3fa56a355312ae",
           "size": 730
+        }
+      ]
+    },
+    {
+      "id": "partikel-bangau-kertas",
+      "kategori": "partikel",
+      "nama": "Bangau kertas",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bangau-kertas-v1-thumb.png",
+        "sha256": "41c387c6aa20bd539a6a19597dca72516452784340c4a94257bfe116efd55dda",
+        "size": 44142
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bangau-kertas-v1-gambar.png",
+          "sha256": "6523c4875d804968f0285047bd1b400096bb3a62d67dec8a8415216656917bb7",
+          "size": 32631
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bangau-kertas-v1-partikel.json",
+          "sha256": "5f99779e5d70ba639d2e37bd6e6ba3e3c5a6042c75e62cf8c5fb8c597eb1ce06",
+          "size": 1609
         }
       ]
     }
