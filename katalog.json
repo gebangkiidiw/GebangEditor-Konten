@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959551,
+  "terbit": 1797959556,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2704,6 +2704,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-led-lingkaran-v1-led-lingkaran.vstpl",
           "sha256": "07101053f73d11f83bb9e8f5f7df40d46ed1b072c75c1da679297751f650631d",
           "size": 1446
+        }
+      ]
+    },
+    {
+      "id": "dj-mahkota-emas",
+      "kategori": "dj",
+      "nama": "Mahkota Emas",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-mahkota-emas-v1-thumb.png",
+        "sha256": "a1201bb42b9c65682374fa99f4b3c0cfb6ee918341fde057ad755a81af528e5f",
+        "size": 26540
+      },
+      "file": [
+        {
+          "nama": "mahkota-emas.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-mahkota-emas-v1-mahkota-emas.vstpl",
+          "sha256": "8acec8004fb120bb7c5a9e837c52423802eb77c64523e9b9fe1e058aaf9b1099",
+          "size": 4948
         }
       ]
     }
