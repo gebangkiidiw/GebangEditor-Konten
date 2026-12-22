@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959634,
+  "terbit": 1797959639,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3029,6 +3029,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-kapsul-kilau-v1-kapsul-kilau.gif",
           "sha256": "cc710a3b213cfc9dda14119341d01a17da263197e69b2354f416a1ffdf47a311",
           "size": 659980
+        }
+      ]
+    },
+    {
+      "id": "stiker-kartu-notifikasi",
+      "kategori": "stiker",
+      "nama": "Kartu Notifikasi",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-kartu-notifikasi-v1-thumb.png",
+        "sha256": "d90fda16559c75e1a72401e649d832baa44720c8b90090e56edaacea617fab64",
+        "size": 23346
+      },
+      "file": [
+        {
+          "nama": "kartu-notifikasi.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-kartu-notifikasi-v1-kartu-notifikasi.gif",
+          "sha256": "85ae823b41e9d8d030007198b4a5635716d0005edec808fb5e76b4d17e9b05d2",
+          "size": 560297
         }
       ]
     }
