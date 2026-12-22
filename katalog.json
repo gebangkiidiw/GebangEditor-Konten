@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959413,
+  "terbit": 1797959419,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2036,6 +2036,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bintang-jatuh-v1-partikel.json",
           "sha256": "deaf3ce8907032256664ba2877b777fc589968e7243da20a193952661726e9f6",
           "size": 937
+        }
+      ]
+    },
+    {
+      "id": "partikel-bulan-bintang",
+      "kategori": "partikel",
+      "nama": "Bulan bintang gantung",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bulan-bintang-v1-thumb.png",
+        "sha256": "cdab20145f12324be2352b9643eb124e29f1d09f88e67c394e2b80090b326e03",
+        "size": 63918
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bulan-bintang-v1-gambar.png",
+          "sha256": "8d77f14a5f950543c8059b5589fb0dc9180a12c3f44323945c359fe792ebbcc2",
+          "size": 12930
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bulan-bintang-v1-partikel.json",
+          "sha256": "a252d8db17375d82316e3582bb861ed962cf0fdb6f92fc8d7406ac76a04813b0",
+          "size": 1297
         }
       ]
     }
