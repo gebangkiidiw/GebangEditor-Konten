@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959429,
+  "terbit": 1797959435,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2120,6 +2120,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-hati-piksel-v1-partikel.json",
           "sha256": "c4d1fbfe1294198e4c6d2d132807f9afd90090fc91e8b90921fd10f10adbc525",
           "size": 946
+        }
+      ]
+    },
+    {
+      "id": "partikel-heksagon-tekno",
+      "kategori": "partikel",
+      "nama": "Heksagon tekno",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-heksagon-tekno-v1-thumb.png",
+        "sha256": "495e5c0b375c05276d2e74b1daf339993740abee323638d74d19bbb60955e649",
+        "size": 45876
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-heksagon-tekno-v1-gambar.png",
+          "sha256": "b125a70400108b40095715bae7ea6f5a13ea6bd8cae78ddf1994f5ff0823e774",
+          "size": 12527
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-heksagon-tekno-v1-partikel.json",
+          "sha256": "1abc8fe524df3a879434f97ddf08bb5df730ed4cbc7a58775c0690d44e8796d6",
+          "size": 799
         }
       ]
     }
