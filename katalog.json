@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959567,
+  "terbit": 1797959572,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2770,6 +2770,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-not-menari-v1-not-menari.vstpl",
           "sha256": "42bce0c973389669201d143ddc454c143ed8d7305e6bf6228d726cad778dfc61",
           "size": 2781
+        }
+      ]
+    },
+    {
+      "id": "dj-ombak-laut",
+      "kategori": "dj",
+      "nama": "Ombak Laut",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-ombak-laut-v1-thumb.png",
+        "sha256": "398ae0d698467902ad033b46b0b7a70cefb49e3248793331cbcf6f9801dc563c",
+        "size": 17336
+      },
+      "file": [
+        {
+          "nama": "ombak-laut.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-ombak-laut-v1-ombak-laut.vstpl",
+          "sha256": "9022d6771778d8140dea826feaa22f652fc35bb57a67af4fc349f6b710acb0c5",
+          "size": 1811
         }
       ]
     }
