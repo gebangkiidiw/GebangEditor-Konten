@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959613,
+  "terbit": 1797959618,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2945,6 +2945,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-berkah-hijau-v1-berkah-hijau.gif",
           "sha256": "b183f8ac5840328856bb82cb63313a0957a295899146aa618cc348ff0748825d",
           "size": 765344
+        }
+      ]
+    },
+    {
+      "id": "stiker-cat-semprot",
+      "kategori": "stiker",
+      "nama": "Cat Semprot",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-cat-semprot-v1-thumb.png",
+        "sha256": "e21eb7dfcf4caab75fee99c21dd6ed01dd305045f6b04a73a70b67104db24536",
+        "size": 32006
+      },
+      "file": [
+        {
+          "nama": "cat-semprot.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-cat-semprot-v1-cat-semprot.gif",
+          "sha256": "473c34f24826c94ba9cad546096df40733e2390fbd3dc98a2d90d90abbfcbab8",
+          "size": 450197
         }
       ]
     }
