@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959478,
+  "terbit": 1797959484,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2372,6 +2372,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-permata-v1-partikel.json",
           "sha256": "c9b408098f2e2934f756e877cb49d27e4873d3ca8bfbf04bbeba6a171fc87c03",
           "size": 1043
+        }
+      ]
+    },
+    {
+      "id": "partikel-pita-pesta",
+      "kategori": "partikel",
+      "nama": "Pita pesta",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-pita-pesta-v1-thumb.png",
+        "sha256": "2582208e528aaf108334b2c55cac476f0655326ad3a55f345075a73fad6c34bd",
+        "size": 34830
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-pita-pesta-v1-gambar.png",
+          "sha256": "d6f185bb8cad5847798cae0c7de263b25056a3a934a3dcd1299f639db4e0e7c7",
+          "size": 25603
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-pita-pesta-v1-partikel.json",
+          "sha256": "2a53d69b85d5ca7952477e9436147ec758889b7c273e2039a35b87c131fb685d",
+          "size": 766
         }
       ]
     }
