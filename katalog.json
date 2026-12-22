@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959701,
+  "terbit": 1797959706,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3260,6 +3260,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-roket-gas-v1-roket-gas.gif",
           "sha256": "f067cce68122272e71768c1448484e0f6129da1bea721005f5060bd3f9ff8b7a",
           "size": 606804
+        }
+      ]
+    },
+    {
+      "id": "stiker-saklar-aktif",
+      "kategori": "stiker",
+      "nama": "Saklar Aktif",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-saklar-aktif-v1-thumb.png",
+        "sha256": "00877310a33e5baed48724252d0d79ad989313bf97d86ac0de71ab41937da185",
+        "size": 12996
+      },
+      "file": [
+        {
+          "nama": "saklar-aktif.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-saklar-aktif-v1-saklar-aktif.gif",
+          "sha256": "ac7cc25c734e6f45d3071382f9c927ffb4f665ee15896a2f32856aa92325e971",
+          "size": 239025
         }
       ]
     }
