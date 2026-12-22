@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959583,
+  "terbit": 1797959589,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2836,6 +2836,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-pemutar-musik-v1-pemutar-musik.vstpl",
           "sha256": "c3cb73bb13e5fb070dcadcec9d287426ccb6a7f82998315f6bfeb67772f1d10e",
           "size": 1688
+        }
+      ]
+    },
+    {
+      "id": "dj-piringan-hitam",
+      "kategori": "dj",
+      "nama": "Piringan Hitam",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-piringan-hitam-v1-thumb.png",
+        "sha256": "9d8817ad0e18ae02d9c189e57e367aedbaced2e645628b047877ce2f974365b4",
+        "size": 29906
+      },
+      "file": [
+        {
+          "nama": "piringan-hitam.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-piringan-hitam-v1-piringan-hitam.vstpl",
+          "sha256": "22ea6ce27ce1138ddde27f3ed0578c4647ebe2c674c2fe7f3a43abeea5128c1e",
+          "size": 109704
         }
       ]
     }
