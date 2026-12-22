@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959605,
+  "terbit": 1797959613,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2924,6 +2924,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-titik-kristal-v1-titik-kristal.vstpl",
           "sha256": "4e96d5b4c6dd38d31f2f4aa159ae43754036aac79061b1adf7dc9e620e0f0bd4",
           "size": 1188
+        }
+      ]
+    },
+    {
+      "id": "stiker-berkah-hijau",
+      "kategori": "stiker",
+      "nama": "Subscribe Barakallah",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-berkah-hijau-v1-thumb.png",
+        "sha256": "d3169741db8b5e794152129488725b72d962a80cdeb575505cc70b47578df9ee",
+        "size": 32013
+      },
+      "file": [
+        {
+          "nama": "berkah-hijau.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-berkah-hijau-v1-berkah-hijau.gif",
+          "sha256": "b183f8ac5840328856bb82cb63313a0957a295899146aa618cc348ff0748825d",
+          "size": 765344
         }
       ]
     }
