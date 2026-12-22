@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959688,
+  "terbit": 1797959694,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3218,6 +3218,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-pita-spanduk-v1-pita-spanduk.gif",
           "sha256": "3e867cbd95de1ccecafaf909d0e125b2148497b3bd3d3e8c312c651fe0502cc7",
           "size": 285017
+        }
+      ]
+    },
+    {
+      "id": "stiker-plakat-emas",
+      "kategori": "stiker",
+      "nama": "Plakat Emas",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-plakat-emas-v1-thumb.png",
+        "sha256": "6a79608a1928ee4c5766d877f7059a9790a120867eeef9ed9ec81290c345d663",
+        "size": 29416
+      },
+      "file": [
+        {
+          "nama": "plakat-emas.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-plakat-emas-v1-plakat-emas.gif",
+          "sha256": "0d96f34d3bd1aee67834108be2ea047c65f932a953f4ef587e27189736fdb185",
+          "size": 619243
         }
       ]
     }
