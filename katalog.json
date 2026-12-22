@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1795332345,
+  "terbit": 1797959397,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -1924,6 +1924,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/preset/preset-anak-gelembung-hijau-v1-preset.json",
           "sha256": "55ae053026a9dd7fe8ab0c508ef7514dd6e35b7f41795efd928862b44db8e97d",
           "size": 934
+        }
+      ]
+    },
+    {
+      "id": "partikel-balon-warna",
+      "kategori": "partikel",
+      "nama": "Balon warna-warni",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-balon-warna-v1-thumb.png",
+        "sha256": "4d65d71ade50bac3f6ebe7c0d0d1133dfb4baecfa87f02df6a5c541b0b1e9c2b",
+        "size": 38975
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-balon-warna-v1-gambar.png",
+          "sha256": "b2f5bdd4714bb9c2b34a39bd2c11a44e5989b6106ed30a240676a5b14e246bcb",
+          "size": 36507
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-balon-warna-v1-partikel.json",
+          "sha256": "84263c725c1d24df5d6d6e471b06a96e5d1db51a4f613d2d8e3fa56a355312ae",
+          "size": 730
         }
       ]
     }
