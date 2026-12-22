@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959408,
+  "terbit": 1797959413,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2008,6 +2008,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bentuk-neon-v1-partikel.json",
           "sha256": "c977a7cea355c1047c1e88c8f8f1ec118aef7fa9600ca11e1560a40069f145f4",
           "size": 760
+        }
+      ]
+    },
+    {
+      "id": "partikel-bintang-jatuh",
+      "kategori": "partikel",
+      "nama": "Bintang jatuh",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bintang-jatuh-v1-thumb.png",
+        "sha256": "5e342775933d3082be6f9f03016830af794390b49f66a8679aff6e942d21fc35",
+        "size": 40920
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bintang-jatuh-v1-gambar.png",
+          "sha256": "5f718978e7082bb3e278c4a144378884ac6c76fb07bd5617e069586984601eac",
+          "size": 5498
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bintang-jatuh-v1-partikel.json",
+          "sha256": "deaf3ce8907032256664ba2877b777fc589968e7243da20a193952661726e9f6",
+          "size": 937
         }
       ]
     }
