@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959618,
+  "terbit": 1797959623,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2966,6 +2966,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-cat-semprot-v1-cat-semprot.gif",
           "sha256": "473c34f24826c94ba9cad546096df40733e2390fbd3dc98a2d90d90abbfcbab8",
           "size": 450197
+        }
+      ]
+    },
+    {
+      "id": "stiker-chat-mengetik",
+      "kategori": "stiker",
+      "nama": "Chat Mengetik",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-chat-mengetik-v1-thumb.png",
+        "sha256": "7d70aecd0a17ab5dde0654636d8cb7be363a3af79832626b4ca54ed9b9b2d8cf",
+        "size": 16693
+      },
+      "file": [
+        {
+          "nama": "chat-mengetik.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-chat-mengetik-v1-chat-mengetik.gif",
+          "sha256": "bcf8b9c25f9ff76f5c00a4d221f03b21ad03560f9128a792e24feac8e65ac8ab",
+          "size": 606791
         }
       ]
     }
