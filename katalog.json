@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959419,
+  "terbit": 1797959424,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2064,6 +2064,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bulan-bintang-v1-partikel.json",
           "sha256": "a252d8db17375d82316e3582bb861ed962cf0fdb6f92fc8d7406ac76a04813b0",
           "size": 1297
+        }
+      ]
+    },
+    {
+      "id": "partikel-ginkgo-emas",
+      "kategori": "partikel",
+      "nama": "Daun ginkgo emas",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ginkgo-emas-v1-thumb.png",
+        "sha256": "3f841a5e8671c384f2fa4f4ab625457acab43dbcbf550c3e85609bc33d8edd22",
+        "size": 45144
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ginkgo-emas-v1-gambar.png",
+          "sha256": "0a0fe98d5fc8ae7bda8082b51130fa5c070caf207b4568f4b41196b9c7114db6",
+          "size": 18812
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ginkgo-emas-v1-partikel.json",
+          "sha256": "827d715560db0f267b833a121762c500da99d1cedc1933f0b1e6eeaa386edee5",
+          "size": 813
         }
       ]
     }
