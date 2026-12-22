@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959484,
+  "terbit": 1797959489,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2400,6 +2400,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-pita-pesta-v1-partikel.json",
           "sha256": "2a53d69b85d5ca7952477e9436147ec758889b7c273e2039a35b87c131fb685d",
           "size": 766
+        }
+      ]
+    },
+    {
+      "id": "partikel-reaksi-suka",
+      "kategori": "partikel",
+      "nama": "Reaksi suka live",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-reaksi-suka-v1-thumb.png",
+        "sha256": "4d58f1ce7ce89d259e28cbb3432c379147366c7d8cd9556315584f09d0f4e3b8",
+        "size": 36753
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-reaksi-suka-v1-gambar.png",
+          "sha256": "f6035a574c46c26bac50df5e6557d92549d448938261106a411d7834d9ee50da",
+          "size": 13371
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-reaksi-suka-v1-partikel.json",
+          "sha256": "57020459cb02102a2972c5d9a6301a80f3c267d4275fef2a52a36f0775a678a1",
+          "size": 657
         }
       ]
     }
