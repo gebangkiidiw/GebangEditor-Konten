@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959435,
+  "terbit": 1797959440,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2148,6 +2148,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-heksagon-tekno-v1-partikel.json",
           "sha256": "1abc8fe524df3a879434f97ddf08bb5df730ed4cbc7a58775c0690d44e8796d6",
           "size": 799
+        }
+      ]
+    },
+    {
+      "id": "partikel-ketupat-gantung",
+      "kategori": "partikel",
+      "nama": "Ketupat gantung",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ketupat-gantung-v1-thumb.png",
+        "sha256": "874187c7a55b4eea6a6cc1b3331de5a709f14b169dfd5601fbd5bfeb8b8b7629",
+        "size": 65026
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ketupat-gantung-v1-gambar.png",
+          "sha256": "25e56bdd9162e9924e4ad405ee11d984e8ff80296034a7e72c00b669620c3822",
+          "size": 17052
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ketupat-gantung-v1-partikel.json",
+          "sha256": "838d7e9166e7e86abc126643b4773707ac56eaa91dec086e652edd7ebadab223",
+          "size": 911
         }
       ]
     }
