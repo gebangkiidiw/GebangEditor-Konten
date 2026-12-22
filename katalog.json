@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959572,
+  "terbit": 1797959577,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2792,6 +2792,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-ombak-laut-v1-ombak-laut.vstpl",
           "sha256": "9022d6771778d8140dea826feaa22f652fc35bb57a67af4fc349f6b710acb0c5",
           "size": 1811
+        }
+      ]
+    },
+    {
+      "id": "dj-osiloskop-hijau",
+      "kategori": "dj",
+      "nama": "Osiloskop Hijau",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-osiloskop-hijau-v1-thumb.png",
+        "sha256": "c6bb6c9e8d66f980a07448dd421a517dc4a811ebd05ed6a2dccf8b697c04e2b4",
+        "size": 22071
+      },
+      "file": [
+        {
+          "nama": "osiloskop-hijau.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-osiloskop-hijau-v1-osiloskop-hijau.vstpl",
+          "sha256": "3739f682acc29c90d28946ea0cb9261f6d182043aad34c170889569bdc9d26b7",
+          "size": 1723
         }
       ]
     }
