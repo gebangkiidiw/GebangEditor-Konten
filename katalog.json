@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959664,
+  "terbit": 1797959670,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3134,6 +3134,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-memuat-subscribe-v1-memuat-subscribe.gif",
           "sha256": "6751399e8acf2343d7665b9739aa097d431922ed5aa185d82fc79c04ab2a59cc",
           "size": 371912
+        }
+      ]
+    },
+    {
+      "id": "stiker-mesin-ketik",
+      "kategori": "stiker",
+      "nama": "Mesin Ketik",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-mesin-ketik-v1-thumb.png",
+        "sha256": "6c2bf3216ca29683e7e137ba428d5c63382c9d23d636cbae297dd8606affb5f9",
+        "size": 27498
+      },
+      "file": [
+        {
+          "nama": "mesin-ketik.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-mesin-ketik-v1-mesin-ketik.gif",
+          "sha256": "51b2c09c4cb6404e9fb51d376eeadbc23c2b987a3f94d37aa9527a94e85d1be2",
+          "size": 657570
         }
       ]
     }
