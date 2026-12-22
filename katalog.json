@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959489,
+  "terbit": 1797959494,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2428,6 +2428,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-reaksi-suka-v1-partikel.json",
           "sha256": "57020459cb02102a2972c5d9a6301a80f3c267d4275fef2a52a36f0775a678a1",
           "size": 657
+        }
+      ]
+    },
+    {
+      "id": "partikel-sakura-mekar",
+      "kategori": "partikel",
+      "nama": "Sakura mekar",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-sakura-mekar-v1-thumb.png",
+        "sha256": "11046ad6daf5ecd0051ab5fa7656fcb745a872839f015baf1d4c1cb6598de26e",
+        "size": 46281
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-sakura-mekar-v1-gambar.png",
+          "sha256": "b5292798cce2d264163efdca3aa0b652f6931bece4262c89dab2a3cfe04d8cf6",
+          "size": 10768
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-sakura-mekar-v1-partikel.json",
+          "sha256": "68932f703b879d47255fe0ebee961f6d6f503fc463ca1b390b35cbd688f0b8f6",
+          "size": 1123
         }
       ]
     }
