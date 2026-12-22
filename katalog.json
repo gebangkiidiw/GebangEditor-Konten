@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959462,
+  "terbit": 1797959467,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2288,6 +2288,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-kristal-salju-v1-partikel.json",
           "sha256": "55ba3147f5f3d9ffe21287b30eeedea75491cc6cd9d6d51e79dd007cd487acb7",
           "size": 732
+        }
+      ]
+    },
+    {
+      "id": "partikel-mawar-merah",
+      "kategori": "partikel",
+      "nama": "Kelopak mawar merah",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-mawar-merah-v1-thumb.png",
+        "sha256": "3930e48baa573e9e0ebc4d185b16018dff7b624fb1dea78cc18408ce7b9fb0e8",
+        "size": 39667
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-mawar-merah-v1-gambar.png",
+          "sha256": "b3ec04d776383fa277d1503ffa8d60606d6daf13e3ac78ee13b54bf1f6af415c",
+          "size": 10453
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-mawar-merah-v1-partikel.json",
+          "sha256": "5ac68160ef327e8aea46177f76e3f25ef99ce9018e86f62a282bc570bcbf8783",
+          "size": 814
         }
       ]
     }
