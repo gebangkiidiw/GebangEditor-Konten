@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959403,
+  "terbit": 1797959408,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -1980,6 +1980,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bangau-kertas-v1-partikel.json",
           "sha256": "5f99779e5d70ba639d2e37bd6e6ba3e3c5a6042c75e62cf8c5fb8c597eb1ce06",
           "size": 1609
+        }
+      ]
+    },
+    {
+      "id": "partikel-bentuk-neon",
+      "kategori": "partikel",
+      "nama": "Bentuk neon",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bentuk-neon-v1-thumb.png",
+        "sha256": "4608a3c163aff3269a35d00d060501cb7095a5752fddbfa4af8d913c137ebf1a",
+        "size": 53313
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bentuk-neon-v1-gambar.png",
+          "sha256": "3bfbb7bfc93d7ca1c61b5208919b6dfae2d60b702de24d2d57da9a45b65257dc",
+          "size": 39059
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-bentuk-neon-v1-partikel.json",
+          "sha256": "c977a7cea355c1047c1e88c8f8f1ec118aef7fa9600ca11e1560a40069f145f4",
+          "size": 760
         }
       ]
     }
