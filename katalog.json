@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959537,
+  "terbit": 1797959541,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2638,6 +2638,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-garis-denyut-v1-garis-denyut.vstpl",
           "sha256": "20f0b55d923818f1cf8d29e50cc3d64a8258c4970a2bf9608c78289a207d3787",
           "size": 954
+        }
+      ]
+    },
+    {
+      "id": "dj-kristal-es",
+      "kategori": "dj",
+      "nama": "Kristal Es",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-kristal-es-v1-thumb.png",
+        "sha256": "13edecc61afe6de0aa92182323ef6fcbb93c7e72f08f0d418d5d75a7044facf2",
+        "size": 26345
+      },
+      "file": [
+        {
+          "nama": "kristal-es.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-kristal-es-v1-kristal-es.vstpl",
+          "sha256": "78e393af52210617cb0cd99734427713e13815127148c50c57556db1c6bd7a98",
+          "size": 6419
         }
       ]
     }
