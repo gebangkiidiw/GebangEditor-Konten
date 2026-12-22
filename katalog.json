@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959670,
+  "terbit": 1797959676,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3155,6 +3155,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-mesin-ketik-v1-mesin-ketik.gif",
           "sha256": "51b2c09c4cb6404e9fb51d376eeadbc23c2b987a3f94d37aa9527a94e85d1be2",
           "size": 657570
+        }
+      ]
+    },
+    {
+      "id": "stiker-papan-neon",
+      "kategori": "stiker",
+      "nama": "Papan Neon",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-papan-neon-v1-thumb.png",
+        "sha256": "cf0392850d0998f10d1d9909f76d1e269352da7c4ea4b9ffc4182d1c57c91913",
+        "size": 51936
+      },
+      "file": [
+        {
+          "nama": "papan-neon.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-papan-neon-v1-papan-neon.gif",
+          "sha256": "e121b03f34edeae686de0cdd626119c35aff0753e0ded04832062ca1cd24ae83",
+          "size": 959270
         }
       ]
     }
