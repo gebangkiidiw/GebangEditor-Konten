@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959456,
+  "terbit": 1797959462,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2260,6 +2260,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-konfeti-pesta-v1-partikel.json",
           "sha256": "05261d03bf3d7b33b86e0b17bb15e971be8282a35772b79f128e167727da4d4e",
           "size": 751
+        }
+      ]
+    },
+    {
+      "id": "partikel-kristal-salju",
+      "kategori": "partikel",
+      "nama": "Kristal salju",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-kristal-salju-v1-thumb.png",
+        "sha256": "430d05fb9ed7a1554e1fc1402f1ffed54538c8413c7ec57281e965a32b387904",
+        "size": 56699
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-kristal-salju-v1-gambar.png",
+          "sha256": "ab98cd0ece15e32c27b2543f764dfca8df2ec76696ef127ad45fc891487f81a7",
+          "size": 10104
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-kristal-salju-v1-partikel.json",
+          "sha256": "55ba3147f5f3d9ffe21287b30eeedea75491cc6cd9d6d51e79dd007cd487acb7",
+          "size": 732
         }
       ]
     }
