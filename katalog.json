@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959628,
+  "terbit": 1797959634,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3008,6 +3008,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-huruf-pelangi-v1-huruf-pelangi.gif",
           "sha256": "b5a37ea00fe3e33ce9857c663443e92a7a0d29297970df0bc6e8e27eaf94cb92",
           "size": 294318
+        }
+      ]
+    },
+    {
+      "id": "stiker-kapsul-kilau",
+      "kategori": "stiker",
+      "nama": "Kapsul Kilau",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-kapsul-kilau-v1-thumb.png",
+        "sha256": "6bad505b32c13f668e03522f0a33d60460e3f33370c895afe486a669d27a4074",
+        "size": 32571
+      },
+      "file": [
+        {
+          "nama": "kapsul-kilau.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-kapsul-kilau-v1-kapsul-kilau.gif",
+          "sha256": "cc710a3b213cfc9dda14119341d01a17da263197e69b2354f416a1ffdf47a311",
+          "size": 659980
         }
       ]
     }
