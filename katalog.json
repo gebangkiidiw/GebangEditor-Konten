@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959676,
+  "terbit": 1797959682,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3176,6 +3176,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-papan-neon-v1-papan-neon.gif",
           "sha256": "e121b03f34edeae686de0cdd626119c35aff0753e0ded04832062ca1cd24ae83",
           "size": 959270
+        }
+      ]
+    },
+    {
+      "id": "stiker-penghitung-naik",
+      "kategori": "stiker",
+      "nama": "Subscriber Naik",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-penghitung-naik-v1-thumb.png",
+        "sha256": "4b011a661a88a6a63752037136bc8aeaeb6c2fc5a3b021d04d646dd072434f2f",
+        "size": 17316
+      },
+      "file": [
+        {
+          "nama": "penghitung-naik.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-penghitung-naik-v1-penghitung-naik.gif",
+          "sha256": "6c99d0dc83d4955bb77cd994166bf6e21e07575da50d8f70c5d1d4e7c77de62a",
+          "size": 767221
         }
       ]
     }
