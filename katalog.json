@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959546,
+  "terbit": 1797959551,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2682,6 +2682,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-led-klasik-v1-led-klasik.vstpl",
           "sha256": "023f3af4929282670c9418f98c73bab80e7626514051281a7e9d96e1559ca53c",
           "size": 830
+        }
+      ]
+    },
+    {
+      "id": "dj-led-lingkaran",
+      "kategori": "dj",
+      "nama": "LED Lingkaran",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-led-lingkaran-v1-thumb.png",
+        "sha256": "4e917afa3673ba6da958f6fdcdfc89d0003fb340b066ca5934ec3931b9ee36ec",
+        "size": 30770
+      },
+      "file": [
+        {
+          "nama": "led-lingkaran.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-led-lingkaran-v1-led-lingkaran.vstpl",
+          "sha256": "07101053f73d11f83bb9e8f5f7df40d46ed1b072c75c1da679297751f650631d",
+          "size": 1446
         }
       ]
     }
