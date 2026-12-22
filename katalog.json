@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959440,
+  "terbit": 1797959445,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2176,6 +2176,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ketupat-gantung-v1-partikel.json",
           "sha256": "838d7e9166e7e86abc126643b4773707ac56eaa91dec086e652edd7ebadab223",
           "size": 911
+        }
+      ]
+    },
+    {
+      "id": "partikel-kilau-emas",
+      "kategori": "partikel",
+      "nama": "Kilau emas",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-kilau-emas-v1-thumb.png",
+        "sha256": "841b225043f0e10691769c987e9fedacc491d5afbfa4429b37d3fb4091e99fa0",
+        "size": 44577
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-kilau-emas-v1-gambar.png",
+          "sha256": "630bea0cd2204672024560a3189104bc6674e3834967e26dd6e4e63c4c4171d0",
+          "size": 3508
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-kilau-emas-v1-partikel.json",
+          "sha256": "03acddf82228c5f2e460ab7771f038405e59c19d4648dae5386770452ac03152",
+          "size": 1244
         }
       ]
     }
