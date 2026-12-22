@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959561,
+  "terbit": 1797959567,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2748,6 +2748,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-malam-ramadan-v1-malam-ramadan.vstpl",
           "sha256": "6d6b3ad8a4d40800d94b0b4741b123f511207ca04971400429baf455e0dda744",
           "size": 37732
+        }
+      ]
+    },
+    {
+      "id": "dj-not-menari",
+      "kategori": "dj",
+      "nama": "Not Menari",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-not-menari-v1-thumb.png",
+        "sha256": "81b6392213f1544243e430b1dfd55096ef769821e58d2475572fcd9aadda6787",
+        "size": 19819
+      },
+      "file": [
+        {
+          "nama": "not-menari.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-not-menari-v1-not-menari.vstpl",
+          "sha256": "42bce0c973389669201d143ddc454c143ed8d7305e6bf6228d726cad778dfc61",
+          "size": 2781
         }
       ]
     }
