@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959467,
+  "terbit": 1797959472,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2316,6 +2316,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-mawar-merah-v1-partikel.json",
           "sha256": "5ac68160ef327e8aea46177f76e3f25ef99ce9018e86f62a282bc570bcbf8783",
           "size": 814
+        }
+      ]
+    },
+    {
+      "id": "partikel-not-musik",
+      "kategori": "partikel",
+      "nama": "Not musik warna",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-not-musik-v1-thumb.png",
+        "sha256": "d4c2a53773d492c4f86636b01d8d6c199cf2c26218bce1b37da2bcd1917822a7",
+        "size": 53291
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-not-musik-v1-gambar.png",
+          "sha256": "6ba932b255bc4138dc2a41e6fd446f265f39a482b617cef1b13393c38f5e9278",
+          "size": 11999
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-not-musik-v1-partikel.json",
+          "sha256": "90ecab2735e5825037b2c2552e0e9af7bb6baaed1665e764a0cb14ecee7dc1b9",
+          "size": 1030
         }
       ]
     }
