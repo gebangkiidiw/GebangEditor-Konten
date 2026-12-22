@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959651,
+  "terbit": 1797959658,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3092,6 +3092,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-ledakan-komik-v1-ledakan-komik.gif",
           "sha256": "18992ad2ba4f5f4bba1e7eea9f1f94a5bfe346a7a06bcb4167f5f88c8798e775",
           "size": 754854
+        }
+      ]
+    },
+    {
+      "id": "stiker-lonceng-notif",
+      "kategori": "stiker",
+      "nama": "Nyalakan Lonceng",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-lonceng-notif-v1-thumb.png",
+        "sha256": "57c72d33164a3e23e1b8b194bd5cbff2cf4ede5baf39f05770aa725ee09ce80a",
+        "size": 19799
+      },
+      "file": [
+        {
+          "nama": "lonceng-notif.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-lonceng-notif-v1-lonceng-notif.gif",
+          "sha256": "8dcf3ea4c7709ceb6c72fe0742dfcb0dfe486217a550c53d414e606ebcc3e70f",
+          "size": 363931
         }
       ]
     }
