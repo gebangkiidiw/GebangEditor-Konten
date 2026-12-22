@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959451,
+  "terbit": 1797959456,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2232,6 +2232,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-koin-emas-v1-partikel.json",
           "sha256": "680335b979afb89c5eb984f3f37307c39f8043e7d6864c2a61106428c27047e6",
           "size": 746
+        }
+      ]
+    },
+    {
+      "id": "partikel-konfeti-pesta",
+      "kategori": "partikel",
+      "nama": "Konfeti pesta",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-konfeti-pesta-v1-thumb.png",
+        "sha256": "93b1c28d4bc626ccdd6107fe900815919e71309d7f3cd2465f8694fd61619476",
+        "size": 32384
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-konfeti-pesta-v1-gambar.png",
+          "sha256": "44d21e9d5e4a5c24c303f3a84a4ef97fd752ec1ef1490b0d4a3a6563949c2714",
+          "size": 3986
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-konfeti-pesta-v1-partikel.json",
+          "sha256": "05261d03bf3d7b33b86e0b17bb15e971be8282a35772b79f128e167727da4d4e",
+          "size": 751
         }
       ]
     }
