@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959445,
+  "terbit": 1797959451,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2204,6 +2204,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-kilau-emas-v1-partikel.json",
           "sha256": "03acddf82228c5f2e460ab7771f038405e59c19d4648dae5386770452ac03152",
           "size": 1244
+        }
+      ]
+    },
+    {
+      "id": "partikel-koin-emas",
+      "kategori": "partikel",
+      "nama": "Hujan koin emas",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-koin-emas-v1-thumb.png",
+        "sha256": "58c4ccb4467426a328e97370d540f899133eb35312a93bc9f2042af77c62e710",
+        "size": 45662
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-koin-emas-v1-gambar.png",
+          "sha256": "74c56cfae1adc7751ba01a9c3de3d8150bbc69503255cec075cc40aeec63b4a5",
+          "size": 7922
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-koin-emas-v1-partikel.json",
+          "sha256": "680335b979afb89c5eb984f3f37307c39f8043e7d6864c2a61106428c27047e6",
+          "size": 746
         }
       ]
     }
