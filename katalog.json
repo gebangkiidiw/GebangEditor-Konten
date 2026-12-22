@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959541,
+  "terbit": 1797959546,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2660,6 +2660,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-kristal-es-v1-kristal-es.vstpl",
           "sha256": "78e393af52210617cb0cd99734427713e13815127148c50c57556db1c6bd7a98",
           "size": 6419
+        }
+      ]
+    },
+    {
+      "id": "dj-led-klasik",
+      "kategori": "dj",
+      "nama": "LED Klasik",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-led-klasik-v1-thumb.png",
+        "sha256": "2f9afd7b54b87302576599ac0b0aeadc3e71e2bca2305bcb0c456b34d7773521",
+        "size": 18319
+      },
+      "file": [
+        {
+          "nama": "led-klasik.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-led-klasik-v1-led-klasik.vstpl",
+          "sha256": "023f3af4929282670c9418f98c73bab80e7626514051281a7e9d96e1559ca53c",
+          "size": 830
         }
       ]
     }
