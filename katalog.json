@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959494,
+  "terbit": 1797959500,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2456,6 +2456,34 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-sakura-mekar-v1-partikel.json",
           "sha256": "68932f703b879d47255fe0ebee961f6d6f503fc463ca1b390b35cbd688f0b8f6",
           "size": 1123
+        }
+      ]
+    },
+    {
+      "id": "partikel-ubur-ubur",
+      "kategori": "partikel",
+      "nama": "Ubur-ubur bercahaya",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ubur-ubur-v1-thumb.png",
+        "sha256": "da7051a7d8f575516ee28d84d99256b88f1a38f8ec99c19faa3d9c41c7108fe3",
+        "size": 59959
+      },
+      "file": [
+        {
+          "nama": "gambar.png",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ubur-ubur-v1-gambar.png",
+          "sha256": "ea9c05a84ea4c0db025675dd08492a7e322f7998870eb217be33ae7910645eb3",
+          "size": 120908
+        },
+        {
+          "nama": "partikel.json",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ubur-ubur-v1-partikel.json",
+          "sha256": "91612ec996d9a0351e52fc53ae16cd394114b9d7143b2bec3a384ea5fa4f699d",
+          "size": 961
         }
       ]
     }
