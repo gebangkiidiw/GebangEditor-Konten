@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959719,
+  "terbit": 1797959724,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3323,6 +3323,27 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-tombol-3d-v1-tombol-3d.gif",
           "sha256": "0bc7e895f7efb52b8990d70b22b13c02e979c6584ed061f1d8553c327dca11a6",
           "size": 451330
+        }
+      ]
+    },
+    {
+      "id": "stiker-tombol-piksel",
+      "kategori": "stiker",
+      "nama": "Tombol Piksel",
+      "premium": false,
+      "versi": 1,
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-tombol-piksel-v1-thumb.png",
+        "sha256": "b7c8b84904549636af1b24ba07e2023f7dd44d1752a3ad37952f1e13ed7c52b6",
+        "size": 1365
+      },
+      "file": [
+        {
+          "nama": "tombol-piksel.gif",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-tombol-piksel-v1-tombol-piksel.gif",
+          "sha256": "ddd1adef4e79ef91df9fde4ba361680ec29f052c158aac5b4a47c2a86c4918e3",
+          "size": 80577
         }
       ]
     }
