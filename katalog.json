@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959516,
+  "terbit": 1797959521,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2550,6 +2550,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-busur-senja-v1-busur-senja.vstpl",
           "sha256": "fae87fb67e492c4e3f2d3b1790b260c489b05606063f8ab1f1f701be2425d9f2",
           "size": 1100
+        }
+      ]
+    },
+    {
+      "id": "dj-cermin-neon",
+      "kategori": "dj",
+      "nama": "Cermin Neon",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.5",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-cermin-neon-v1-thumb.png",
+        "sha256": "62a9676f67d4bea2f1962d5671bb961619d99b94b192a42794486a8fa0dd4916",
+        "size": 27506
+      },
+      "file": [
+        {
+          "nama": "cermin-neon.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-cermin-neon-v1-cermin-neon.vstpl",
+          "sha256": "6ce3b95a852c5537215188ba7793316bd3ee03afc2e613509be1e6b420cd1f08",
+          "size": 784
         }
       ]
     }
