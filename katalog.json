@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798276735,
+  "terbit": 1798276747,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3572,6 +3572,29 @@
           "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-rain-drop-glass/stock-rain-drop-glass-v1-Tetes_Hujan_di_Kaca.mp4",
           "sha256": "6451438fe1c4c7ef9b2f9e347eca4cd15c318fc2a337da54f14adb873c75631f",
           "size": 21914088
+        }
+      ]
+    },
+    {
+      "id": "stock-tetesan-tunggal",
+      "kategori": "stock",
+      "nama": "Tetesan Tunggal",
+      "premium": true,
+      "versi": 1,
+      "blend": "screen",
+      "minApp": "0.1.32",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stock/stock-tetesan-tunggal-v1-thumb.png",
+        "sha256": "65bf9f4877efa7afb0ab808266826efd46e144014fdd7d33cfd32539f709485c",
+        "size": 1933
+      },
+      "file": [
+        {
+          "nama": "Tetesan Tunggal.mp4",
+          "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-tetesan-tunggal/stock-tetesan-tunggal-v1-Tetesan_Tunggal.mp4",
+          "sha256": "0d142ac05e1e7e6205eec3bb604ecfa5c669f94015937f8db31cf944fcb5ad64",
+          "size": 7090748
         }
       ]
     }
