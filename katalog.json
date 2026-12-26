@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798276567,
+  "terbit": 1798276588,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3390,6 +3390,29 @@
           "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-atap-sedang/stock-atap-sedang-v1-Hujan_di_Atap.mp4",
           "sha256": "e10739a18239348b603768049804e528b341db33ec21a0fcf74d9835d9a15559",
           "size": 22194446
+        }
+      ]
+    },
+    {
+      "id": "stock-efek-hujan-kaca",
+      "kategori": "stock",
+      "nama": "Hujan di Kaca",
+      "premium": true,
+      "versi": 1,
+      "blend": "screen",
+      "minApp": "0.1.32",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stock/stock-efek-hujan-kaca-v1-thumb.png",
+        "sha256": "a7c71a586763fa94a2bdb8c360cbb5c98279f5d1733a970410633dffccc99d7f",
+        "size": 43189
+      },
+      "file": [
+        {
+          "nama": "Hujan di Kaca.mp4",
+          "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-efek-hujan-kaca/stock-efek-hujan-kaca-v1-Hujan_di_Kaca.mp4",
+          "sha256": "1a8189f7c5106448b157ec185d4c486efb4608a9a95c54e81a4b99cf095bd69f",
+          "size": 36021695
         }
       ]
     }
