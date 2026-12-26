@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798276698,
+  "terbit": 1798276719,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3526,6 +3526,29 @@
           "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-hujan-rintik/stock-hujan-rintik-v1-Hujan_Rintik.mp4",
           "sha256": "592fc1f0b8c829ffcdf76344196647b86e0ed73126dd9f1238b10ce48377affa",
           "size": 30110628
+        }
+      ]
+    },
+    {
+      "id": "stock-kabut",
+      "kategori": "stock",
+      "nama": "Kabut",
+      "premium": true,
+      "versi": 1,
+      "blend": "screen",
+      "minApp": "0.1.32",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stock/stock-kabut-v1-thumb.png",
+        "sha256": "c6db09efbed807b851201bf03d84fef3fce7d633de3392d38deffe70a78450de",
+        "size": 35992
+      },
+      "file": [
+        {
+          "nama": "Kabut.mp4",
+          "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-kabut/stock-kabut-v1-Kabut.mp4",
+          "sha256": "0223d3fab458651eeb5a5bd77cd2e11dc4d89e43d850550fef1e06c264bd5566",
+          "size": 29482537
         }
       ]
     }
