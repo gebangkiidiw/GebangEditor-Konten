@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798276613,
+  "terbit": 1798276633,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3435,6 +3435,28 @@
           "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-fire/stock-fire-v1-Api_Unggun.mp4",
           "sha256": "7ad8812ae790dff905699ab17612cbe48b9e4de2da5764a70ea74fe69bbe0b50",
           "size": 30081279
+        }
+      ]
+    },
+    {
+      "id": "stock-hujan-angin",
+      "kategori": "stock",
+      "nama": "Hujan Angin",
+      "premium": true,
+      "versi": 1,
+      "minApp": "0.1.32",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stock/stock-hujan-angin-v1-thumb.png",
+        "sha256": "cf10b7cc19c1ef347758d4221105923b6271315d7fe234a1c4b17edc45b8cc9a",
+        "size": 42814
+      },
+      "file": [
+        {
+          "nama": "Hujan Angin.mp4",
+          "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-hujan-angin/stock-hujan-angin-v1-Hujan_Angin.mp4",
+          "sha256": "4973b5e1e473beff2aa944890fe01f2a20e1b8b68d2209ff741be3fb54de0299",
+          "size": 30227928
         }
       ]
     }
