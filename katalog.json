@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798276588,
+  "terbit": 1798276613,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3413,6 +3413,28 @@
           "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-efek-hujan-kaca/stock-efek-hujan-kaca-v1-Hujan_di_Kaca.mp4",
           "sha256": "1a8189f7c5106448b157ec185d4c486efb4608a9a95c54e81a4b99cf095bd69f",
           "size": 36021695
+        }
+      ]
+    },
+    {
+      "id": "stock-fire",
+      "kategori": "stock",
+      "nama": "Api Unggun",
+      "premium": true,
+      "versi": 1,
+      "minApp": "0.1.32",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stock/stock-fire-v1-thumb.png",
+        "sha256": "cffc2742ef037f5bddf9eae80d2c106fd2a9a4c6c4a8b2d3dcefd9bd3c8a69db",
+        "size": 54445
+      },
+      "file": [
+        {
+          "nama": "Api Unggun.mp4",
+          "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-fire/stock-fire-v1-Api_Unggun.mp4",
+          "sha256": "7ad8812ae790dff905699ab17612cbe48b9e4de2da5764a70ea74fe69bbe0b50",
+          "size": 30081279
         }
       ]
     }
