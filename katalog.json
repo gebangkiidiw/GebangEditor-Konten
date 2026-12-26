@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798276747,
+  "terbit": 1798276767,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3595,6 +3595,29 @@
           "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-tetesan-tunggal/stock-tetesan-tunggal-v1-Tetesan_Tunggal.mp4",
           "sha256": "0d142ac05e1e7e6205eec3bb604ecfa5c669f94015937f8db31cf944fcb5ad64",
           "size": 7090748
+        }
+      ]
+    },
+    {
+      "id": "stock-uap-kopi",
+      "kategori": "stock",
+      "nama": "Uap Kopi",
+      "premium": true,
+      "versi": 1,
+      "blend": "screen",
+      "minApp": "0.1.32",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stock/stock-uap-kopi-v1-thumb.png",
+        "sha256": "c545de05c64b0c957e12e47044df27ad768efe25b0042b3eb959235c5ff4f8cd",
+        "size": 15910
+      },
+      "file": [
+        {
+          "nama": "Uap Kopi.mp4",
+          "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-uap-kopi/stock-uap-kopi-v1-Uap_Kopi.mp4",
+          "sha256": "5248669df4f484853b2b693ac3dea649e6544c27004c3a9a3625c7b9df099ee4",
+          "size": 25928903
         }
       ]
     }
