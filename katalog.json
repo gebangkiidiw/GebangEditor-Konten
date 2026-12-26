@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1797959724,
+  "terbit": 1798276532,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3344,6 +3344,29 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stiker/stiker-tombol-piksel-v1-tombol-piksel.gif",
           "sha256": "ddd1adef4e79ef91df9fde4ba361680ec29f052c158aac5b4a47c2a86c4918e3",
           "size": 80577
+        }
+      ]
+    },
+    {
+      "id": "stock-petir",
+      "kategori": "stock",
+      "nama": "Petir",
+      "premium": true,
+      "versi": 1,
+      "blend": "screen",
+      "minApp": "0.1.32",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stock/stock-petir-v1-thumb.png",
+        "sha256": "326fdebe659a922623497367cb9b7a14942c90195597286f82ee45cb8b7609ad",
+        "size": 4133
+      },
+      "file": [
+        {
+          "nama": "Petir.mp4",
+          "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-petir/stock-petir-v1-Petir.mp4",
+          "sha256": "3ece6b8cebd3eb8c0ff47614a3906f28cbb95684ddc735d599ce92d6c7606afe",
+          "size": 225043
         }
       ]
     }
