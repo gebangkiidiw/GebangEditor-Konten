@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798276655,
+  "terbit": 1798276680,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3480,6 +3480,29 @@
           "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-hujan-deras-miring/stock-hujan-deras-miring-v1-Hujan_Deras_Miring.mp4",
           "sha256": "8c57edb6326a139fe174e18907f96f7df50a1c2f5012750e46f356a47fd95e13",
           "size": 29921926
+        }
+      ]
+    },
+    {
+      "id": "stock-hujan-percikan",
+      "kategori": "stock",
+      "nama": "Hujan Percikan",
+      "premium": true,
+      "versi": 1,
+      "blend": "screen",
+      "minApp": "0.1.32",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stock/stock-hujan-percikan-v1-thumb.png",
+        "sha256": "62648a9445c373c16a7a7cb1216447c541ba38cf1a9603008dc16314790ecc27",
+        "size": 22962
+      },
+      "file": [
+        {
+          "nama": "Hujan Percikan.mp4",
+          "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-hujan-percikan/stock-hujan-percikan-v1-Hujan_Percikan.mp4",
+          "sha256": "02a20a6bb363324c78d6acce1aea9707c765e145fd0d76abf3785d6a0152020b",
+          "size": 30211472
         }
       ]
     }
