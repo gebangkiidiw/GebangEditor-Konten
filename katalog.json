@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798276633,
+  "terbit": 1798276655,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3457,6 +3457,29 @@
           "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-hujan-angin/stock-hujan-angin-v1-Hujan_Angin.mp4",
           "sha256": "4973b5e1e473beff2aa944890fe01f2a20e1b8b68d2209ff741be3fb54de0299",
           "size": 30227928
+        }
+      ]
+    },
+    {
+      "id": "stock-hujan-deras-miring",
+      "kategori": "stock",
+      "nama": "Hujan Deras Miring",
+      "premium": true,
+      "versi": 1,
+      "blend": "screen",
+      "minApp": "0.1.32",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/stock/stock-hujan-deras-miring-v1-thumb.png",
+        "sha256": "e0c529a4db18a7f37e86ce602c9aeaade31038a9dfde2f1b5d32552eac75f8cf",
+        "size": 47523
+      },
+      "file": [
+        {
+          "nama": "Hujan Deras Miring.mp4",
+          "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-hujan-deras-miring/stock-hujan-deras-miring-v1-Hujan_Deras_Miring.mp4",
+          "sha256": "8c57edb6326a139fe174e18907f96f7df50a1c2f5012750e46f356a47fd95e13",
+          "size": 29921926
         }
       ]
     }
