@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798383055,
+  "terbit": 1798383058,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2484,28 +2484,6 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ubur-ubur-v1-partikel.json",
           "sha256": "91612ec996d9a0351e52fc53ae16cd394114b9d7143b2bec3a384ea5fa4f699d",
           "size": 961
-        }
-      ]
-    },
-    {
-      "id": "dj-batang-pelangi",
-      "kategori": "dj",
-      "nama": "Batang Pelangi",
-      "premium": false,
-      "versi": 1,
-      "minApp": "0.1.5",
-      "thumb": {
-        "nama": "thumb.png",
-        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-batang-pelangi-v1-thumb.png",
-        "sha256": "2022e5453f8f055904a2ee10663cced06985d80a75ffd8a0849a7f4579f5cf3b",
-        "size": 24612
-      },
-      "file": [
-        {
-          "nama": "batang-pelangi.vstpl",
-          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-batang-pelangi-v1-batang-pelangi.vstpl",
-          "sha256": "c03e4c0381bf80e01c83c3b5dcd54c5520789cc78f93a190282eae44c710e4ad",
-          "size": 598
         }
       ]
     },
