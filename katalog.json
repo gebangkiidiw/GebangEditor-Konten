@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798383063,
+  "terbit": 1798383065,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2484,28 +2484,6 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ubur-ubur-v1-partikel.json",
           "sha256": "91612ec996d9a0351e52fc53ae16cd394114b9d7143b2bec3a384ea5fa4f699d",
           "size": 961
-        }
-      ]
-    },
-    {
-      "id": "dj-cincin-api",
-      "kategori": "dj",
-      "nama": "Cincin Api",
-      "premium": false,
-      "versi": 1,
-      "minApp": "0.1.5",
-      "thumb": {
-        "nama": "thumb.png",
-        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-cincin-api-v1-thumb.png",
-        "sha256": "79ea8f9b84500e9416fdddc2fe12e5b9212affcc2ff70b968e5f207b90a7c471",
-        "size": 21260
-      },
-      "file": [
-        {
-          "nama": "cincin-api.vstpl",
-          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-cincin-api-v1-cincin-api.vstpl",
-          "sha256": "7821e6cbfceb7b59d69cf72905a18e5e7301e01c0ffc150867ef66a8cece4909",
-          "size": 1881
         }
       ]
     },
