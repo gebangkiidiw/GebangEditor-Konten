@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798383403,
+  "terbit": 1798383405,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2484,28 +2484,6 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ubur-ubur-v1-partikel.json",
           "sha256": "91612ec996d9a0351e52fc53ae16cd394114b9d7143b2bec3a384ea5fa4f699d",
           "size": 961
-        }
-      ]
-    },
-    {
-      "id": "dj-pemutar-musik",
-      "kategori": "dj",
-      "nama": "Pemutar Musik",
-      "premium": false,
-      "versi": 1,
-      "minApp": "0.1.5",
-      "thumb": {
-        "nama": "thumb.png",
-        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-pemutar-musik-v1-thumb.png",
-        "sha256": "583461558b1ccdba1cba5bdf1417fbfa95c74ee31a2f2cab3da771f8f04ab3da",
-        "size": 17020
-      },
-      "file": [
-        {
-          "nama": "pemutar-musik.vstpl",
-          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-pemutar-musik-v1-pemutar-musik.vstpl",
-          "sha256": "c3cb73bb13e5fb070dcadcec9d287426ccb6a7f82998315f6bfeb67772f1d10e",
-          "size": 1688
         }
       ]
     },
