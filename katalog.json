@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798382863,
+  "terbit": 1798382868,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3640,6 +3640,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-bilah-waktu-v1-bilah-waktu.vstpl",
           "sha256": "cbcf609eb42a3fc453378cc21c5c85d15c2a8cfe865134158a1284d3d0e86035",
           "size": 3299
+        }
+      ]
+    },
+    {
+      "id": "dj-penggaris",
+      "kategori": "dj",
+      "nama": "Penggaris",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.18",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-penggaris-v1-thumb.png",
+        "sha256": "3f5d7393e8057b7efd3ff2fee90bb489658048d804171bbc300b7c4678d889d2",
+        "size": 19817
+      },
+      "file": [
+        {
+          "nama": "penggaris.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-penggaris-v1-penggaris.vstpl",
+          "sha256": "ea23dc7a4a2a5ea5ddd12f62baa5393da538801ee00528c772c8ec4298d431f8",
+          "size": 5313
         }
       ]
     }
