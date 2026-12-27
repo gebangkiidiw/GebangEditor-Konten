@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798383065,
+  "terbit": 1798383068,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2484,28 +2484,6 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/partikel/partikel-ubur-ubur-v1-partikel.json",
           "sha256": "91612ec996d9a0351e52fc53ae16cd394114b9d7143b2bec3a384ea5fa4f699d",
           "size": 961
-        }
-      ]
-    },
-    {
-      "id": "dj-detak-cinta",
-      "kategori": "dj",
-      "nama": "Detak Cinta",
-      "premium": false,
-      "versi": 1,
-      "minApp": "0.1.5",
-      "thumb": {
-        "nama": "thumb.png",
-        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-detak-cinta-v1-thumb.png",
-        "sha256": "104360fe110ad68c32336d4dfd4c38dcb37eaea4816240dc5aa8649245ecb3eb",
-        "size": 33129
-      },
-      "file": [
-        {
-          "nama": "detak-cinta.vstpl",
-          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-detak-cinta-v1-detak-cinta.vstpl",
-          "sha256": "e66c46ea2fd8cc641f27b60b630a18eb6b551781c8d16cef3516fac6da2bde72",
-          "size": 16838
         }
       ]
     },
