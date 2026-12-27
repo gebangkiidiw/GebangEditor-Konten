@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798383086,
+  "terbit": 1798383089,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2572,28 +2572,6 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-pemutar-musik-v1-pemutar-musik.vstpl",
           "sha256": "c3cb73bb13e5fb070dcadcec9d287426ccb6a7f82998315f6bfeb67772f1d10e",
           "size": 1688
-        }
-      ]
-    },
-    {
-      "id": "dj-portal-segi-enam",
-      "kategori": "dj",
-      "nama": "Portal Segi Enam",
-      "premium": false,
-      "versi": 1,
-      "minApp": "0.1.5",
-      "thumb": {
-        "nama": "thumb.png",
-        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-portal-segi-enam-v1-thumb.png",
-        "sha256": "396880622ed436b9dfb189541697dec41d1db1ac16b22c83bfeabee828cc44fb",
-        "size": 29665
-      },
-      "file": [
-        {
-          "nama": "portal-segi-enam.vstpl",
-          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-portal-segi-enam-v1-portal-segi-enam.vstpl",
-          "sha256": "1db82c7752534f6385d223f5e154b6f054592c157a1705d8375abdbf61ec2e9c",
-          "size": 1419
         }
       ]
     },
