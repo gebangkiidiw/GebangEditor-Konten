@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798382868,
+  "terbit": 1798382873,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3662,6 +3662,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-penggaris-v1-penggaris.vstpl",
           "sha256": "ea23dc7a4a2a5ea5ddd12f62baa5393da538801ee00528c772c8ec4298d431f8",
           "size": 5313
+        }
+      ]
+    },
+    {
+      "id": "dj-angka-berisi",
+      "kategori": "dj",
+      "nama": "Angka Berisi",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.18",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-angka-berisi-v1-thumb.png",
+        "sha256": "aa04aa03910deb8c3280548a10a43cefc9e70694b46b6542bd4d022002d5c0fa",
+        "size": 17046
+      },
+      "file": [
+        {
+          "nama": "angka-berisi.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-angka-berisi-v1-angka-berisi.vstpl",
+          "sha256": "ea9dc08eb52dfcd08061af5ac55414dddb390ad3cb888b742f9b02995688827e",
+          "size": 1763
         }
       ]
     }
