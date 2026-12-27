@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798276767,
+  "terbit": 1798382863,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3618,6 +3618,28 @@
           "url": "https://gebangstudio.web.id/api/editor-license/konten/stock-uap-kopi/stock-uap-kopi-v1-Uap_Kopi.mp4",
           "sha256": "5248669df4f484853b2b693ac3dea649e6544c27004c3a9a3625c7b9df099ee4",
           "size": 25928903
+        }
+      ]
+    },
+    {
+      "id": "dj-bilah-waktu",
+      "kategori": "dj",
+      "nama": "Bilah Waktu",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.18",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-bilah-waktu-v1-thumb.png",
+        "sha256": "aed91f19d263b4b88c595ec282a67061f8f392b5b627de569e038933bc186e90",
+        "size": 18478
+      },
+      "file": [
+        {
+          "nama": "bilah-waktu.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-bilah-waktu-v1-bilah-waktu.vstpl",
+          "sha256": "cbcf609eb42a3fc453378cc21c5c85d15c2a8cfe865134158a1284d3d0e86035",
+          "size": 3299
         }
       ]
     }
