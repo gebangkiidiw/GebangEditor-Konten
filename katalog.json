@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798383081,
+  "terbit": 1798383083,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2528,28 +2528,6 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-malam-ramadan-v1-malam-ramadan.vstpl",
           "sha256": "6d6b3ad8a4d40800d94b0b4741b123f511207ca04971400429baf455e0dda744",
           "size": 37732
-        }
-      ]
-    },
-    {
-      "id": "dj-ombak-laut",
-      "kategori": "dj",
-      "nama": "Ombak Laut",
-      "premium": false,
-      "versi": 1,
-      "minApp": "0.1.5",
-      "thumb": {
-        "nama": "thumb.png",
-        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-ombak-laut-v1-thumb.png",
-        "sha256": "398ae0d698467902ad033b46b0b7a70cefb49e3248793331cbcf6f9801dc563c",
-        "size": 17336
-      },
-      "file": [
-        {
-          "nama": "ombak-laut.vstpl",
-          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-ombak-laut-v1-ombak-laut.vstpl",
-          "sha256": "9022d6771778d8140dea826feaa22f652fc35bb57a67af4fc349f6b710acb0c5",
-          "size": 1811
         }
       ]
     },
