@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798383089,
+  "terbit": 1798383091,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -2572,28 +2572,6 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-pemutar-musik-v1-pemutar-musik.vstpl",
           "sha256": "c3cb73bb13e5fb070dcadcec9d287426ccb6a7f82998315f6bfeb67772f1d10e",
           "size": 1688
-        }
-      ]
-    },
-    {
-      "id": "dj-retro-synthwave",
-      "kategori": "dj",
-      "nama": "Retro Synthwave",
-      "premium": false,
-      "versi": 1,
-      "minApp": "0.1.5",
-      "thumb": {
-        "nama": "thumb.png",
-        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-retro-synthwave-v1-thumb.png",
-        "sha256": "2af96062d498176098725957a58d7791b18d952154378b744d9da3a41f369efe",
-        "size": 19348
-      },
-      "file": [
-        {
-          "nama": "retro-synthwave.vstpl",
-          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-retro-synthwave-v1-retro-synthwave.vstpl",
-          "sha256": "c8f336cfea98b18f677b7edab78b9fa1f93dffea0d75ac61cd52aa4bcf2ec177",
-          "size": 2202
         }
       ]
     },
