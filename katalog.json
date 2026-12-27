@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "terbit": 1798382873,
+  "terbit": 1798382878,
   "item": [
     {
       "id": "preset-murotal-ayat-putih",
@@ -3684,6 +3684,28 @@
           "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-angka-berisi-v1-angka-berisi.vstpl",
           "sha256": "ea9dc08eb52dfcd08061af5ac55414dddb390ad3cb888b742f9b02995688827e",
           "size": 1763
+        }
+      ]
+    },
+    {
+      "id": "dj-baris",
+      "kategori": "dj",
+      "nama": "Baris",
+      "premium": false,
+      "versi": 1,
+      "minApp": "0.1.18",
+      "thumb": {
+        "nama": "thumb.png",
+        "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-baris-v1-thumb.png",
+        "sha256": "1c74edfed59e55879fdcb42a0e271c1dadfcdcba72f0abb6ce52fd18e1d876b4",
+        "size": 13173
+      },
+      "file": [
+        {
+          "nama": "baris.vstpl",
+          "url": "https://github.com/gebangkiidiw/GebangEditor-Konten/releases/download/dj/dj-baris-v1-baris.vstpl",
+          "sha256": "bd6a7088ca7ecb1ebc66d7b5dec9a4109974787b360811472e01508ad2c97a6f",
+          "size": 1693
         }
       ]
     }
